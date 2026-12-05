@@ -31,6 +31,8 @@ waiting for a thumb brave enough
 to let it leave my hands at last.
 """
 
+assert 1 <= len(POEM) <= 1000  # gate: entry.txt is UTF-8, 1-1000 chars
+
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
